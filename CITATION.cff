@@ -2,7 +2,15 @@ cff-version: 1.2.0
 message: "If you use this CRCC railway product certification registry dataset in engineering documentation, procurement verification, or research, please cite it as below."
 title: "ChinaRailGrid China CRCC Railway Product Certification Registry (Bilingual Open Dataset)"
 type: dataset
-version: "2026.12.1"
+version: "2026.12.2"
+doi: "10.5281/zenodo.25729680"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25729680"
+    description: "Zenodo Concept DOI (resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.25729681"
+    description: "Zenodo Version DOI for v2026.12.2"
 date-released: "2026-12-28"
 license: CC-BY-4.0
 url: "https://www.chinarailgrid.com/crcc-verify"

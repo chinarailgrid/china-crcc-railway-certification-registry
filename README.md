@@ -1,6 +1,6 @@
 # China CRCC Railway Product Certification Registry (Bilingual Open Dataset)
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Snapshot: 2026-12-28](https://img.shields.io/badge/Snapshot-2026--12--28-0B1B33.svg)](docs/data-cleaning-log.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25729680.svg)](https://doi.org/10.5281/zenodo.25729680) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Snapshot: 2026-12-28](https://img.shields.io/badge/Snapshot-2026--12--28-0B1B33.svg)](docs/data-cleaning-log.md)
 
 Open, machine-readable bilingual (Chinese/English) dataset of **5,190 active CRCC railway product certificates** issued under China Railway Test & Certification Center (CRCC) schemes, structured for railway EPC procurement teams, rolling-stock and electrification engineers, standards researchers, and industrial supply-chain analysts.
 
