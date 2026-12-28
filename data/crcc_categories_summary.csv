@@ -1,0 +1,31 @@
+category_code,category_zh,category_en,rule_count,active_cert_count,certified_manufacturer_count,top_standards
+03,03铁路机车零部件,Railway Locomotive Components,16,182,71,TJ/JW 034-2014; TJ/JW 033-2017; TJ/JW 038-2014; TJ/JW 044-2014; TB/T 2591-2007
+05,05铁路机车电气装置,Railway Locomotive Electrical Equipment,12,30,16,TB/T 3061-2016; GB/T 25122.1-2018; GB/T 25122.3-2018; TJ/JW 032-2014; TB/T 3197-2018
+06,06铁路车辆零部件,Railway Vehicle Components,55,462,162,TB/T 3104.1-2020; TJ/CL 592-2022; TJ/CL 252.1-2012; TB/T 1491-2015; TB/T 1979-2023
+07,07铁路车辆电器部件,Railway Vehicle Electrical Components,1,1,1,TB/T 2219-2005
+08,08机车车辆部件,Locomotive and Rolling Stock Components,2,6,4,TB/T 60-2014; TB/T 3087-2016
+08,08铁路机车车辆通用零部件,General-Purpose Railway Rolling Stock Components,1,1,1,TB/T 3087-2016
+09,09动车组零部件,EMU Components,13,339,66,TJ/CL 284-2014; TJ/CL 310-2014; TJ/CL 275A-2024; TJ/CL 328-2014; TJ/CL 307-2019
+10,10动车组电气装置,EMU Electrical Equipment,6,9,7,TJ/CL 311-2014; GB/T 25123.2-2018; TJ/CL 316-2014; TJ/CL 318-2014; TJ/CL 325-2014
+11,11铁路信号设备,Railway Signaling Equipment,50,666,137,Q/CR 716-2019; TB/T 3485-2017; TB/T 3100.1-2017; TB/T 2311-2017; TB/T 3027-2015
+12,12铁路通信设备,Railway Communication Equipment,16,136,49,Q/CR 575-2022; Q/CR 651.1-2018; TB/T 3375-2018; Q/CR 651.1-2018/XG1-2020; TB/T 3201-2015
+13,13铁路线上构件、配件,Railway Track Components and Fittings,38,1930,566,TB/T 3065-2020; Q/CR 562.2-2017; Q/CR 562.2-2017/XG-2018; TB/T 1495-2020; Q/CR 749.3-2020
+14,14铁路线路养护机具,Railway Track Maintenance Tools and Equipment,4,68,18,TJ/GW 036-2005; Q/CR 885-2022; Q/CR 886-2022; Q/CR 896-2022; Q/CR 788-2020
+15,15铁道牵引供电设备、器材,Railway Traction Power Supply Equipment and Fittings,23,1007,179,TB/T 2809-2017; TB/T 2075.3-2024; TB/T 2075.4-2024; TB/T 2075.1-2024; TB/T 2075.6-2024
+16,16铁路运输包装及设备,Railway Transport Packaging and Devices,3,26,17,TB/T 2973.1-2024; TJ/CW 005A-2026; Q/CR 901-2022; TJ/CW 005-2015; TB/T 1941-2013
+16,16铁路运输包装及装备,Railway Transport Packaging and Equipment,3,13,9,TB/T 1941-2013; TB/T 2775.1-2005; TB/T 2775.2-2005
+17,17大型养路机械零部件,Heavy Track Maintenance Machinery Components,1,3,3,TB/T 2333-2010
+17,17铁路养路机械,Railway Track Maintenance Machinery,1,1,1,TB/T 2333-2010
+51,51城市轨道交通机车辆产品,Urban Rail Transit Rolling Stock Products,19,48,13,T/CAMET 04004.8-2018; T/CAMET 04004.7-2018; T/CAMET 04014-2019; T/CAMET 04004.6-2018; T/CAMET 04002.1-2018
+51,51城轨车辆及零部件,Urban Rail Vehicles and Components,10,13,7,T/CAMET 04004.7-2018; T/CAMET 04004.8-2018; GB/T 25123.4-2015; T/CAMET 04002.1-2018; T/CAMET 04002.2-2018
+52,52城轨牵引供电产品,Urban Rail Traction Power Supply Products,6,57,16,TB/T 3199.2-2018; TB/T 3252-2022
+52,52城市轨道交通牵引供电产品,Urban Rail Transit Traction Power Supply Products,4,24,7,TB/T 3199.2-2018; TB/T 3252-2022
+53,53城轨工务产品,Urban Rail Track Works Products,9,91,50,TB/T 3065-2020; TB/T 1495-2020; TB/T 3570-2021; TB/T 412-2020; TB/T 3320-2013
+53,53城市轨道交通工务产品,Urban Rail Transit Track Works Products,6,16,7,TB/T 412-2020; CJ/T 482-2015; TB/T 1780-2023; TB/T 447-2020; CRCC/T 007-2018
+54,54城轨通信信号产品,Urban Rail Communication and Signaling Products,1,1,1,TB/T 2296-2019
+55,55城际车站设备,Intercity Railway Station Equipment,1,8,3,
+55,55城市轨道交通车站设备,Urban Rail Transit Station Equipment,1,6,2,CJ/T 236-2022
+56,56城轨安全控制类产品,Urban Rail Safety Control Products,1,21,4,T/CAMET 04012-2018; T/CAMET 04010.1-2018; T/CAMET 04010.2-2018; T/CAMET 04011.7-2018; CJ/T 407-2012
+56,56安全控制类,Safety Control Products,2,20,4,T/CAMET 04012-2018; T/CAMET 04010.1-2018; T/CAMET 04010.2-2018; T/CAMET 04011.7-2018; T/CAMET 04011.2-2018
+57,57铁路/城轨新能源产品,Railway and Urban Rail New-Energy Products,2,3,3,T/CAMET 13006.2-2023; GB/T 36287-2018; T/CNESA 1202-2020
+UNSPECIFIED,（公告规则号 22.04.5301，类别待核）,Unclassified (CRCC Notice Rule 22.04.5301),0,2,2,

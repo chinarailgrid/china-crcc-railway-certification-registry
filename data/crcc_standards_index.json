@@ -1,0 +1,5312 @@
+[
+  {
+    "standard_code": "TB/T 3065-2020",
+    "base_code": "TB/T 3065",
+    "std_type": "TB/T",
+    "active_cert_count": 165,
+    "certified_manufacturer_count": 71,
+    "rule_count": 6,
+    "sample_categories_en": "Railway Track Components and Fittings; Urban Rail Track Works Products",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3065"
+  },
+  {
+    "standard_code": "TB/T 1495-2020",
+    "base_code": "TB/T 1495",
+    "std_type": "TB/T",
+    "active_cert_count": 153,
+    "certified_manufacturer_count": 65,
+    "rule_count": 6,
+    "sample_categories_en": "Railway Track Components and Fittings; Urban Rail Track Works Products",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-1495"
+  },
+  {
+    "standard_code": "Q/CR 562.2-2017",
+    "base_code": "Q/CR 562.2",
+    "std_type": "Q/CR",
+    "active_cert_count": 131,
+    "certified_manufacturer_count": 21,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/q-cr-562"
+  },
+  {
+    "standard_code": "Q/CR 562.2-2017/XG-2018",
+    "base_code": "Q/CR 562.2",
+    "std_type": "Q/CR",
+    "active_cert_count": 125,
+    "certified_manufacturer_count": 20,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/q-cr-562"
+  },
+  {
+    "standard_code": "Q/CR 749.3-2020",
+    "base_code": "Q/CR 749.3",
+    "std_type": "Q/CR",
+    "active_cert_count": 116,
+    "certified_manufacturer_count": 47,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 564-2017",
+    "base_code": "Q/CR 564",
+    "std_type": "Q/CR",
+    "active_cert_count": 111,
+    "certified_manufacturer_count": 55,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 564-2017/XG1-2024",
+    "base_code": "Q/CR 564",
+    "std_type": "Q/CR",
+    "active_cert_count": 111,
+    "certified_manufacturer_count": 55,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 563-2017",
+    "base_code": "Q/CR 563",
+    "std_type": "Q/CR",
+    "active_cert_count": 108,
+    "certified_manufacturer_count": 51,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 563-2017/XG1-2024",
+    "base_code": "Q/CR 563",
+    "std_type": "Q/CR",
+    "active_cert_count": 108,
+    "certified_manufacturer_count": 51,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 412-2020",
+    "base_code": "TB/T 412",
+    "std_type": "TB/T",
+    "active_cert_count": 89,
+    "certified_manufacturer_count": 18,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings; Urban Rail Track Works Products; Urban Rail Transit Track Works Products",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-412"
+  },
+  {
+    "standard_code": "TB/T 3570-2021",
+    "base_code": "TB/T 3570",
+    "std_type": "TB/T",
+    "active_cert_count": 78,
+    "certified_manufacturer_count": 32,
+    "rule_count": 6,
+    "sample_categories_en": "Railway Track Components and Fittings; Urban Rail Track Works Products",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3570"
+  },
+  {
+    "standard_code": "Q/CR 565-2017",
+    "base_code": "Q/CR 565",
+    "std_type": "Q/CR",
+    "active_cert_count": 65,
+    "certified_manufacturer_count": 36,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Track Components and Fittings; Urban Rail Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 565-2017/XG1-2024",
+    "base_code": "Q/CR 565",
+    "std_type": "Q/CR",
+    "active_cert_count": 64,
+    "certified_manufacturer_count": 36,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3360.2-2023",
+    "base_code": "TB/T 3360.2",
+    "std_type": "TB/T",
+    "active_cert_count": 53,
+    "certified_manufacturer_count": 28,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 284-2014",
+    "base_code": "TJ/CL 284",
+    "std_type": "TJ/CL",
+    "active_cert_count": 50,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3395.5-2015",
+    "base_code": "TB/T 3395.5",
+    "std_type": "TB/T",
+    "active_cert_count": 49,
+    "certified_manufacturer_count": 20,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3395"
+  },
+  {
+    "standard_code": "TJ/GW 036-2005",
+    "base_code": "TJ/GW 036",
+    "std_type": "TJ/GW",
+    "active_cert_count": 46,
+    "certified_manufacturer_count": 18,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2965-2018",
+    "base_code": "TB/T 2965",
+    "std_type": "TB/T",
+    "active_cert_count": 44,
+    "certified_manufacturer_count": 27,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 562.1-2018",
+    "base_code": "Q/CR 562.1",
+    "std_type": "Q/CR",
+    "active_cert_count": 43,
+    "certified_manufacturer_count": 23,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/q-cr-562"
+  },
+  {
+    "standard_code": "TB/T 2809-2017",
+    "base_code": "TB/T 2809",
+    "std_type": "TB/T",
+    "active_cert_count": 43,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2809"
+  },
+  {
+    "standard_code": "Q/CR 716-2019",
+    "base_code": "Q/CR 716",
+    "std_type": "Q/CR",
+    "active_cert_count": 42,
+    "certified_manufacturer_count": 15,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.3-2024",
+    "base_code": "TB/T 2075.3",
+    "std_type": "TB/T",
+    "active_cert_count": 42,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2075.4-2024",
+    "base_code": "TB/T 2075.4",
+    "std_type": "TB/T",
+    "active_cert_count": 42,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 3485-2017",
+    "base_code": "TB/T 3485",
+    "std_type": "TB/T",
+    "active_cert_count": 42,
+    "certified_manufacturer_count": 15,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 749.1-2020",
+    "base_code": "Q/CR 749.1",
+    "std_type": "Q/CR",
+    "active_cert_count": 39,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 749.2-2020",
+    "base_code": "Q/CR 749.2",
+    "std_type": "Q/CR",
+    "active_cert_count": 39,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3395.3-2015",
+    "base_code": "TB/T 3395.3",
+    "std_type": "TB/T",
+    "active_cert_count": 38,
+    "certified_manufacturer_count": 16,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3395"
+  },
+  {
+    "standard_code": "TB/T 3395.4-2015",
+    "base_code": "TB/T 3395.4",
+    "std_type": "TB/T",
+    "active_cert_count": 38,
+    "certified_manufacturer_count": 14,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3395"
+  },
+  {
+    "standard_code": "TB/T 2075.1-2024",
+    "base_code": "TB/T 2075.1",
+    "std_type": "TB/T",
+    "active_cert_count": 37,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TJ/JW 034-2014",
+    "base_code": "TJ/JW 034",
+    "std_type": "TJ/JW",
+    "active_cert_count": 37,
+    "certified_manufacturer_count": 10,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.6-2024",
+    "base_code": "TB/T 2075.6",
+    "std_type": "TB/T",
+    "active_cert_count": 36,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "Q/CR 979.11-2023",
+    "base_code": "Q/CR 979.11",
+    "std_type": "Q/CR",
+    "active_cert_count": 35,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.3-2023",
+    "base_code": "Q/CR 979.3",
+    "std_type": "Q/CR",
+    "active_cert_count": 35,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.4-2023",
+    "base_code": "Q/CR 979.4",
+    "std_type": "Q/CR",
+    "active_cert_count": 35,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.11-2024",
+    "base_code": "TB/T 2075.11",
+    "std_type": "TB/T",
+    "active_cert_count": 35,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 3111-2017",
+    "base_code": "TB/T 3111",
+    "std_type": "TB/T",
+    "active_cert_count": 33,
+    "certified_manufacturer_count": 10,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 479-2015",
+    "base_code": "Q/CR 479",
+    "std_type": "Q/CR",
+    "active_cert_count": 32,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 479-2015/XG1-2025",
+    "base_code": "Q/CR 479",
+    "std_type": "Q/CR",
+    "active_cert_count": 32,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 481-2015",
+    "base_code": "Q/CR 481",
+    "std_type": "Q/CR",
+    "active_cert_count": 32,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.13-2023",
+    "base_code": "Q/CR 979.13",
+    "std_type": "Q/CR",
+    "active_cert_count": 32,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.13-2024",
+    "base_code": "TB/T 2075.13",
+    "std_type": "TB/T",
+    "active_cert_count": 32,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 3100.1-2017",
+    "base_code": "TB/T 3100.1",
+    "std_type": "TB/T",
+    "active_cert_count": 32,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3104.1-2020",
+    "base_code": "TB/T 3104.1",
+    "std_type": "TB/T",
+    "active_cert_count": 32,
+    "certified_manufacturer_count": 24,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components; Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 481-2015/XG1-2025",
+    "base_code": "Q/CR 481",
+    "std_type": "Q/CR",
+    "active_cert_count": 31,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 592-2022",
+    "base_code": "TJ/CL 592",
+    "std_type": "TJ/CL",
+    "active_cert_count": 31,
+    "certified_manufacturer_count": 23,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.1-2023",
+    "base_code": "Q/CR 979.1",
+    "std_type": "Q/CR",
+    "active_cert_count": 30,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.6-2023",
+    "base_code": "Q/CR 979.6",
+    "std_type": "Q/CR",
+    "active_cert_count": 30,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3360.1-2023",
+    "base_code": "TB/T 3360.1",
+    "std_type": "TB/T",
+    "active_cert_count": 29,
+    "certified_manufacturer_count": 29,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/GD 040-2025",
+    "base_code": "TJ/GD 040",
+    "std_type": "TJ/GD",
+    "active_cert_count": 28,
+    "certified_manufacturer_count": 25,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 252.1-2012",
+    "base_code": "TJ/CL 252.1",
+    "std_type": "TJ/CL",
+    "active_cert_count": 27,
+    "certified_manufacturer_count": 14,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 28427-2012",
+    "base_code": "GB/T 28427",
+    "std_type": "GB/T",
+    "active_cert_count": 26,
+    "certified_manufacturer_count": 24,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1491-2015",
+    "base_code": "TB/T 1491",
+    "std_type": "TB/T",
+    "active_cert_count": 26,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1979-2023",
+    "base_code": "TB/T 1979",
+    "std_type": "TB/T",
+    "active_cert_count": 25,
+    "certified_manufacturer_count": 20,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2973.1-2024",
+    "base_code": "TB/T 2973.1",
+    "std_type": "TB/T",
+    "active_cert_count": 25,
+    "certified_manufacturer_count": 12,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Transport Packaging and Devices; Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3395.2-2015",
+    "base_code": "TB/T 3395.2",
+    "std_type": "TB/T",
+    "active_cert_count": 25,
+    "certified_manufacturer_count": 13,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3395"
+  },
+  {
+    "standard_code": "Q/CR 912-2022",
+    "base_code": "Q/CR 912",
+    "std_type": "Q/CR",
+    "active_cert_count": 24,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.12-2023",
+    "base_code": "Q/CR 979.12",
+    "std_type": "Q/CR",
+    "active_cert_count": 24,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.12-2024",
+    "base_code": "TB/T 2075.12",
+    "std_type": "TB/T",
+    "active_cert_count": 24,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2311-2017",
+    "base_code": "TB/T 2311",
+    "std_type": "TB/T",
+    "active_cert_count": 24,
+    "certified_manufacturer_count": 15,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 308-2014",
+    "base_code": "TJ/CL 308",
+    "std_type": "TJ/CL",
+    "active_cert_count": 24,
+    "certified_manufacturer_count": 6,
+    "rule_count": 2,
+    "sample_categories_en": "EMU Components; Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 575-2022",
+    "base_code": "Q/CR 575",
+    "std_type": "Q/CR",
+    "active_cert_count": 23,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 651.1-2018",
+    "base_code": "Q/CR 651.1",
+    "std_type": "Q/CR",
+    "active_cert_count": 23,
+    "certified_manufacturer_count": 9,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1961-2023",
+    "base_code": "TB/T 1961",
+    "std_type": "TB/T",
+    "active_cert_count": 23,
+    "certified_manufacturer_count": 8,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Vehicle Components; Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3375-2018",
+    "base_code": "TB/T 3375",
+    "std_type": "TB/T",
+    "active_cert_count": 23,
+    "certified_manufacturer_count": 9,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 310-2014",
+    "base_code": "TJ/CL 310",
+    "std_type": "TJ/CL",
+    "active_cert_count": 23,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 549.2-2016",
+    "base_code": "Q/CR 549.2",
+    "std_type": "Q/CR",
+    "active_cert_count": 22,
+    "certified_manufacturer_count": 14,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 549.5-2016",
+    "base_code": "Q/CR 549.5",
+    "std_type": "Q/CR",
+    "active_cert_count": 22,
+    "certified_manufacturer_count": 17,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3329-2013",
+    "base_code": "TB/T 3329",
+    "std_type": "TB/T",
+    "active_cert_count": 22,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3329"
+  },
+  {
+    "standard_code": "TJ/CL 275A-2024",
+    "base_code": "TJ/CL 275A",
+    "std_type": "TJ/CL",
+    "active_cert_count": 22,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2331-2020",
+    "base_code": "TB/T 2331",
+    "std_type": "TB/T",
+    "active_cert_count": 21,
+    "certified_manufacturer_count": 18,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Track Components and Fittings; Urban Rail Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3027-2015",
+    "base_code": "TB/T 3027",
+    "std_type": "TB/T",
+    "active_cert_count": 21,
+    "certified_manufacturer_count": 8,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3199.2-2018",
+    "base_code": "TB/T 3199.2",
+    "std_type": "TB/T",
+    "active_cert_count": 21,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Traction Power Supply Products; Urban Rail Transit Traction Power Supply Products",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3199"
+  },
+  {
+    "standard_code": "GB/T 25020.1-2025",
+    "base_code": "GB/T 25020.1",
+    "std_type": "GB/T",
+    "active_cert_count": 20,
+    "certified_manufacturer_count": 14,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/gb-t-25020"
+  },
+  {
+    "standard_code": "Q/CR 470-2015",
+    "base_code": "Q/CR 470",
+    "std_type": "Q/CR",
+    "active_cert_count": 20,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 480-2015",
+    "base_code": "Q/CR 480",
+    "std_type": "Q/CR",
+    "active_cert_count": 19,
+    "certified_manufacturer_count": 10,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 480-2015/XG1-2025",
+    "base_code": "Q/CR 480",
+    "std_type": "Q/CR",
+    "active_cert_count": 19,
+    "certified_manufacturer_count": 10,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 885-2022",
+    "base_code": "Q/CR 885",
+    "std_type": "Q/CR",
+    "active_cert_count": 19,
+    "certified_manufacturer_count": 17,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1528.2-2018",
+    "base_code": "TB/T 1528.2",
+    "std_type": "TB/T",
+    "active_cert_count": 19,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2344.1-2020",
+    "base_code": "TB/T 2344.1",
+    "std_type": "TB/T",
+    "active_cert_count": 19,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3112.3-2017",
+    "base_code": "TB/T 3112.3",
+    "std_type": "TB/T",
+    "active_cert_count": 19,
+    "certified_manufacturer_count": 10,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 456.2-2019",
+    "base_code": "TB/T 456.2",
+    "std_type": "TB/T",
+    "active_cert_count": 19,
+    "certified_manufacturer_count": 14,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Vehicle Components; Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 328-2014",
+    "base_code": "TJ/CL 328",
+    "std_type": "TJ/CL",
+    "active_cert_count": 19,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 615-2025",
+    "base_code": "TJ/CL 615",
+    "std_type": "TJ/CL",
+    "active_cert_count": 19,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1017-2024",
+    "base_code": "Q/CR 1017",
+    "std_type": "Q/CR",
+    "active_cert_count": 18,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2211-2018",
+    "base_code": "TB/T 2211",
+    "std_type": "TB/T",
+    "active_cert_count": 18,
+    "certified_manufacturer_count": 10,
+    "rule_count": 4,
+    "sample_categories_en": "Railway Vehicle Components; Railway Locomotive Components; Urban Rail Transit Rolling Stock Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3012-2016",
+    "base_code": "TB/T 3012",
+    "std_type": "TB/T",
+    "active_cert_count": 18,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3320-2013",
+    "base_code": "TB/T 3320",
+    "std_type": "TB/T",
+    "active_cert_count": 18,
+    "certified_manufacturer_count": 15,
+    "rule_count": 2,
+    "sample_categories_en": "Urban Rail Track Works Products; Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 613-2025",
+    "base_code": "TJ/CL 613",
+    "std_type": "TJ/CL",
+    "active_cert_count": 18,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/GD 023-2018",
+    "base_code": "TJ/GD 023",
+    "std_type": "TJ/GD",
+    "active_cert_count": 18,
+    "certified_manufacturer_count": 10,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 5224-2023",
+    "base_code": "GB/T 5224",
+    "std_type": "GB/T",
+    "active_cert_count": 17,
+    "certified_manufacturer_count": 17,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1853-2018",
+    "base_code": "TB/T 1853",
+    "std_type": "TB/T",
+    "active_cert_count": 17,
+    "certified_manufacturer_count": 15,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2975-2018",
+    "base_code": "TB/T 2975",
+    "std_type": "TB/T",
+    "active_cert_count": 17,
+    "certified_manufacturer_count": 17,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3479-2017",
+    "base_code": "TB/T 3479",
+    "std_type": "TB/T",
+    "active_cert_count": 17,
+    "certified_manufacturer_count": 17,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3479"
+  },
+  {
+    "standard_code": "TJ/CL 611-2025",
+    "base_code": "TJ/CL 611",
+    "std_type": "TJ/CL",
+    "active_cert_count": 17,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1001-2023",
+    "base_code": "Q/CR 1001",
+    "std_type": "Q/CR",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 806-2020",
+    "base_code": "Q/CR 806",
+    "std_type": "Q/CR",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 907-2022",
+    "base_code": "Q/CR 907",
+    "std_type": "Q/CR",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04012-2018",
+    "base_code": "T/CAMET 04012",
+    "std_type": "T/CAMET",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2476.1-2017",
+    "base_code": "TB/T 2476.1",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2476"
+  },
+  {
+    "standard_code": "TB/T 2476.3-2017",
+    "base_code": "TB/T 2476.3",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2476"
+  },
+  {
+    "standard_code": "TB/T 2476.4-2017",
+    "base_code": "TB/T 2476.4",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2476"
+  },
+  {
+    "standard_code": "TB/T 3100.3-2017",
+    "base_code": "TB/T 3100.3",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3100.4-2017",
+    "base_code": "TB/T 3100.4",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3100.5-2017",
+    "base_code": "TB/T 3100.5",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3100.6-2017",
+    "base_code": "TB/T 3100.6",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 16,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3206-2017",
+    "base_code": "TB/T 3206",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3287-2013",
+    "base_code": "TB/T 3287",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 10,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3395.1-2015",
+    "base_code": "TB/T 3395.1",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3395"
+  },
+  {
+    "standard_code": "TB/T 3593-2025",
+    "base_code": "TB/T 3593",
+    "std_type": "TB/T",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 7,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 307-2019",
+    "base_code": "TJ/CL 307",
+    "std_type": "TJ/CL",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 616-2025",
+    "base_code": "TJ/CL 616",
+    "std_type": "TJ/CL",
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 535-2016",
+    "base_code": "Q/CR 535",
+    "std_type": "Q/CR",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 14,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 651.1-2018/XG1-2020",
+    "base_code": "Q/CR 651.1",
+    "std_type": "Q/CR",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 686-2018",
+    "base_code": "Q/CR 686",
+    "std_type": "Q/CR",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 901-2022",
+    "base_code": "Q/CR 901",
+    "std_type": "Q/CR",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 8,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Communication Equipment; Railway Transport Packaging and Devices",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 924-2022",
+    "base_code": "Q/CR 924",
+    "std_type": "Q/CR",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 925-2022",
+    "base_code": "Q/CR 925",
+    "std_type": "Q/CR",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 926-2022",
+    "base_code": "Q/CR 926",
+    "std_type": "Q/CR",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3201-2015",
+    "base_code": "TB/T 3201",
+    "std_type": "TB/T",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3226-2010",
+    "base_code": "TB/T 3226",
+    "std_type": "TB/T",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3435-2016",
+    "base_code": "TB/T 3435",
+    "std_type": "TB/T",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 15,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 341-2014",
+    "base_code": "TJ/CL 341",
+    "std_type": "TJ/CL",
+    "active_cert_count": 15,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1005-2023",
+    "base_code": "Q/CR 1005",
+    "std_type": "Q/CR",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 6,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Vehicle Components; EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 442-2020",
+    "base_code": "Q/CR 442",
+    "std_type": "Q/CR",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 573-2023",
+    "base_code": "Q/CR 573",
+    "std_type": "Q/CR",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 658-2018",
+    "base_code": "Q/CR 658",
+    "std_type": "Q/CR",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 831-2021",
+    "base_code": "Q/CR 831",
+    "std_type": "Q/CR",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 14,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 931-2022",
+    "base_code": "Q/CR 931",
+    "std_type": "Q/CR",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04004.8-2018",
+    "base_code": "T/CAMET 04004.8",
+    "std_type": "T/CAMET",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 7,
+    "rule_count": 2,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products; Urban Rail Vehicles and Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2286-2020",
+    "base_code": "TB/T 2286",
+    "std_type": "TB/T",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2286"
+  },
+  {
+    "standard_code": "TB/T 2927-2015",
+    "base_code": "TB/T 2927",
+    "std_type": "TB/T",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 258-2013",
+    "base_code": "TJ/CL 258",
+    "std_type": "TJ/CL",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 290-2014",
+    "base_code": "TJ/CL 290",
+    "std_type": "TJ/CL",
+    "active_cert_count": 14,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04010.1-2018",
+    "base_code": "T/CAMET 04010.1",
+    "std_type": "T/CAMET",
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04010.2-2018",
+    "base_code": "T/CAMET 04010.2",
+    "std_type": "T/CAMET",
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04011.7-2018",
+    "base_code": "T/CAMET 04011.7",
+    "std_type": "T/CAMET",
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1528.1-2018",
+    "base_code": "TB/T 1528.1",
+    "std_type": "TB/T",
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1869.7-2023",
+    "base_code": "TB/T 1869.7",
+    "std_type": "TB/T",
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-1869"
+  },
+  {
+    "standard_code": "TB/T 2698-2009",
+    "base_code": "TB/T 2698",
+    "std_type": "TB/T",
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 5,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3467-2024",
+    "base_code": "TB/T 3467",
+    "std_type": "TB/T",
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 252.2-2012",
+    "base_code": "TJ/CL 252.2",
+    "std_type": "TJ/CL",
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 13,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 287-2014",
+    "base_code": "TJ/CL 287",
+    "std_type": "TJ/CL",
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 489-2020",
+    "base_code": "Q/CR 489",
+    "std_type": "Q/CR",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 562.3-2018",
+    "base_code": "Q/CR 562.3",
+    "std_type": "Q/CR",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/q-cr-562"
+  },
+  {
+    "standard_code": "Q/CR 781-2020",
+    "base_code": "Q/CR 781",
+    "std_type": "Q/CR",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.18-2023",
+    "base_code": "Q/CR 979.18",
+    "std_type": "Q/CR",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.23-2023",
+    "base_code": "Q/CR 979.23",
+    "std_type": "Q/CR",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.18-2024",
+    "base_code": "TB/T 2075.18",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2075.23-2024",
+    "base_code": "TB/T 2075.23",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2206-2018",
+    "base_code": "TB/T 2206",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2765.1-2024",
+    "base_code": "TB/T 2765.1",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2803-2003",
+    "base_code": "TB/T 2803",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2838-2015",
+    "base_code": "TB/T 2838",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2841-2019",
+    "base_code": "TB/T 2841",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 3,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Vehicle Components; Urban Rail Transit Rolling Stock Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2980-2023",
+    "base_code": "TB/T 2980",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 5,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components; Urban Rail Vehicles and Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3327-2015",
+    "base_code": "TB/T 3327",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 12,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3330-2015",
+    "base_code": "TB/T 3330",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3532-2018",
+    "base_code": "TB/T 3532",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3578-2022",
+    "base_code": "TB/T 3578",
+    "std_type": "TB/T",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 5,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 088-2005",
+    "base_code": "TJ/CL 088",
+    "std_type": "TJ/CL",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 6,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 276A-2024",
+    "base_code": "TJ/CL 276A",
+    "std_type": "TJ/CL",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 279-2014",
+    "base_code": "TJ/CL 279",
+    "std_type": "TJ/CL",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 211-2018",
+    "base_code": "TJ/DW 211",
+    "std_type": "TJ/DW",
+    "active_cert_count": 12,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 756.2-2020",
+    "base_code": "Q/CR 756.2",
+    "std_type": "Q/CR",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 10,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.17-2023",
+    "base_code": "Q/CR 979.17",
+    "std_type": "Q/CR",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.8-2023",
+    "base_code": "Q/CR 979.8",
+    "std_type": "Q/CR",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1413-2016",
+    "base_code": "TB/T 1413",
+    "std_type": "TB/T",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.17-2024",
+    "base_code": "TB/T 2075.17",
+    "std_type": "TB/T",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2075.8-2024",
+    "base_code": "TB/T 2075.8",
+    "std_type": "TB/T",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 11,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2465-2010",
+    "base_code": "TB/T 2465",
+    "std_type": "TB/T",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3112.2-2017",
+    "base_code": "TB/T 3112.2",
+    "std_type": "TB/T",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3252-2022",
+    "base_code": "TB/T 3252",
+    "std_type": "TB/T",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Traction Power Supply Products; Urban Rail Transit Traction Power Supply Products",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3252"
+  },
+  {
+    "standard_code": "TJ/CL 552-2018",
+    "base_code": "TJ/CL 552",
+    "std_type": "TJ/CL",
+    "active_cert_count": 11,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 638-2018",
+    "base_code": "Q/CR 638",
+    "std_type": "Q/CR",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 759-2020",
+    "base_code": "Q/CR 759",
+    "std_type": "Q/CR",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 10,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 759-2020/XG1-2024",
+    "base_code": "Q/CR 759",
+    "std_type": "Q/CR",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 10,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 817-2021",
+    "base_code": "Q/CR 817",
+    "std_type": "Q/CR",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 886-2022",
+    "base_code": "Q/CR 886",
+    "std_type": "Q/CR",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.22-2023",
+    "base_code": "Q/CR 979.22",
+    "std_type": "Q/CR",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 10,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04004.7-2018",
+    "base_code": "T/CAMET 04004.7",
+    "std_type": "T/CAMET",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 5,
+    "rule_count": 2,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products; Urban Rail Vehicles and Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.22-2024",
+    "base_code": "TB/T 2075.22",
+    "std_type": "TB/T",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 10,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2916-2017",
+    "base_code": "TB/T 2916",
+    "std_type": "TB/T",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3039-2002",
+    "base_code": "TB/T 3039",
+    "std_type": "TB/T",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3439-2016",
+    "base_code": "TB/T 3439",
+    "std_type": "TB/T",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3505-2018",
+    "base_code": "TB/T 3505",
+    "std_type": "TB/T",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3531-2018",
+    "base_code": "TB/T 3531",
+    "std_type": "TB/T",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 456.3-2018",
+    "base_code": "TB/T 456.3",
+    "std_type": "TB/T",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 10,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 470-2016",
+    "base_code": "TJ/CL 470",
+    "std_type": "TJ/CL",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 619-2025",
+    "base_code": "TJ/CL 619",
+    "std_type": "TJ/CL",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 035-2014",
+    "base_code": "TJ/DW 035",
+    "std_type": "TJ/DW",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 033-2017",
+    "base_code": "TJ/JW 033",
+    "std_type": "TJ/JW",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 9,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 038-2014",
+    "base_code": "TJ/JW 038",
+    "std_type": "TJ/JW",
+    "active_cert_count": 10,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 223-2022",
+    "base_code": "Q/CR 223",
+    "std_type": "Q/CR",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 568-2017",
+    "base_code": "Q/CR 568",
+    "std_type": "Q/CR",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 568-2017/XG1-2021",
+    "base_code": "Q/CR 568",
+    "std_type": "Q/CR",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 672-2018",
+    "base_code": "Q/CR 672",
+    "std_type": "Q/CR",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04011.2-2018",
+    "base_code": "T/CAMET 04011.2",
+    "std_type": "T/CAMET",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2945-1999",
+    "base_code": "TB/T 2945",
+    "std_type": "TB/T",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 5,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3038-2002",
+    "base_code": "TB/T 3038",
+    "std_type": "TB/T",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3470.1-2025",
+    "base_code": "TB/T 3470.1",
+    "std_type": "TB/T",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3497-2017",
+    "base_code": "TB/T 3497",
+    "std_type": "TB/T",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 285-2014",
+    "base_code": "TJ/CL 285",
+    "std_type": "TJ/CL",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 561-2018",
+    "base_code": "TJ/CL 561",
+    "std_type": "TJ/CL",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 614-2025",
+    "base_code": "TJ/CL 614",
+    "std_type": "TJ/CL",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 9,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CW 005A-2026",
+    "base_code": "TJ/CW 005A",
+    "std_type": "TJ/CW",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Transport Packaging and Devices",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 197-2017",
+    "base_code": "TJ/DW 197",
+    "std_type": "TJ/DW",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 267-2025",
+    "base_code": "TJ/DW 267",
+    "std_type": "TJ/DW",
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1057-2025",
+    "base_code": "Q/CR 1057",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 615-2017",
+    "base_code": "Q/CR 615",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 660-2018",
+    "base_code": "Q/CR 660",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 7-2014",
+    "base_code": "Q/CR 7",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 715-2019",
+    "base_code": "Q/CR 715",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 902-2022",
+    "base_code": "Q/CR 902",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 930-2024",
+    "base_code": "Q/CR 930",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 955-2023",
+    "base_code": "Q/CR 955",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 6,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 955-2023/XG1-2024",
+    "base_code": "Q/CR 955",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 6,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 970-2023",
+    "base_code": "Q/CR 970",
+    "std_type": "Q/CR",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1869.4-2013",
+    "base_code": "TB/T 1869.4",
+    "std_type": "TB/T",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-1869"
+  },
+  {
+    "standard_code": "TB/T 1941-2013",
+    "base_code": "TB/T 1941",
+    "std_type": "TB/T",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Transport Packaging and Equipment; Railway Transport Packaging and Devices",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2344.2-2020",
+    "base_code": "TB/T 2344.2",
+    "std_type": "TB/T",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3104.3-2017",
+    "base_code": "TB/T 3104.3",
+    "std_type": "TB/T",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 6,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Locomotive Components; Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3160.1-2016",
+    "base_code": "TB/T 3160.1",
+    "std_type": "TB/T",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3160.2-2017",
+    "base_code": "TB/T 3160.2",
+    "std_type": "TB/T",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 610-2025",
+    "base_code": "TJ/CL 610",
+    "std_type": "TJ/CL",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 612-2025",
+    "base_code": "TJ/CL 612",
+    "std_type": "TJ/CL",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 163-2014",
+    "base_code": "TJ/DW 163",
+    "std_type": "TJ/DW",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 235-2022",
+    "base_code": "TJ/DW 235",
+    "std_type": "TJ/DW",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 235A-2025",
+    "base_code": "TJ/DW 235A",
+    "std_type": "TJ/DW",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 242-2021",
+    "base_code": "TJ/DW 242",
+    "std_type": "TJ/DW",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 259-2024",
+    "base_code": "TJ/DW 259",
+    "std_type": "TJ/DW",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 8,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 044-2014",
+    "base_code": "TJ/JW 044",
+    "std_type": "TJ/JW",
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CRCC/T(DW) 001-2023",
+    "base_code": "CRCC/T(DW) 001",
+    "std_type": "CRCC/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 25338.1-2019",
+    "base_code": "GB/T 25338.1",
+    "std_type": "GB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 3,
+    "rule_count": 3,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 523-2022",
+    "base_code": "Q/CR 523",
+    "std_type": "Q/CR",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 549.3-2016",
+    "base_code": "Q/CR 549.3",
+    "std_type": "Q/CR",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 572-2017",
+    "base_code": "Q/CR 572",
+    "std_type": "Q/CR",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 633-2018",
+    "base_code": "Q/CR 633",
+    "std_type": "Q/CR",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 633-2018/XG1-2023",
+    "base_code": "Q/CR 633",
+    "std_type": "Q/CR",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 744-2020",
+    "base_code": "Q/CR 744",
+    "std_type": "Q/CR",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 818-2021",
+    "base_code": "Q/CR 818",
+    "std_type": "Q/CR",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 843-2021",
+    "base_code": "Q/CR 843",
+    "std_type": "Q/CR",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 870-2022",
+    "base_code": "Q/CR 870",
+    "std_type": "Q/CR",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1528.3-2018",
+    "base_code": "TB/T 1528.3",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1632.1-2014",
+    "base_code": "TB/T 1632.1",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1632.3-2019",
+    "base_code": "TB/T 1632.3",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1869.6-2018",
+    "base_code": "TB/T 1869.6",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-1869"
+  },
+  {
+    "standard_code": "TB/T 2026-2018",
+    "base_code": "TB/T 2026",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2140-2008",
+    "base_code": "TB/T 2140",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2591-2007",
+    "base_code": "TB/T 2591",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2813-2015",
+    "base_code": "TB/T 2813",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3202-2020",
+    "base_code": "TB/T 3202",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3307.1-2020",
+    "base_code": "TB/T 3307.1",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3483-2017",
+    "base_code": "TB/T 3483",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3529-2018",
+    "base_code": "TB/T 3529",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3533-2018",
+    "base_code": "TB/T 3533",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3534-2018",
+    "base_code": "TB/T 3534",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3539-2018",
+    "base_code": "TB/T 3539",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 7,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3541.5-2018",
+    "base_code": "TB/T 3541.5",
+    "std_type": "TB/T",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 334-2013",
+    "base_code": "TJ/CL 334",
+    "std_type": "TJ/CL",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CW 005-2015",
+    "base_code": "TJ/CW 005",
+    "std_type": "TJ/CW",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Transport Packaging and Devices",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 202-2019",
+    "base_code": "TJ/DW 202",
+    "std_type": "TJ/DW",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 216-2019",
+    "base_code": "TJ/DW 216",
+    "std_type": "TJ/DW",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/GD 002-2013",
+    "base_code": "TJ/GD 002",
+    "std_type": "TJ/GD",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 5,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 035-2014",
+    "base_code": "TJ/JW 035",
+    "std_type": "TJ/JW",
+    "active_cert_count": 7,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CJ/T 236-2022",
+    "base_code": "CJ/T 236",
+    "std_type": "CJ/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Transit Station Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CJ/T 407-2012",
+    "base_code": "CJ/T 407",
+    "std_type": "CJ/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 12758-2023",
+    "base_code": "GB/T 12758",
+    "std_type": "GB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 639-2018",
+    "base_code": "Q/CR 639",
+    "std_type": "Q/CR",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 666-2018",
+    "base_code": "Q/CR 666",
+    "std_type": "Q/CR",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 683-2018",
+    "base_code": "Q/CR 683",
+    "std_type": "Q/CR",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 877-2022",
+    "base_code": "Q/CR 877",
+    "std_type": "Q/CR",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04010.3-2018",
+    "base_code": "T/CAMET 04010.3",
+    "std_type": "T/CAMET",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04011.1-2018",
+    "base_code": "T/CAMET 04011.1",
+    "std_type": "T/CAMET",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04011.3-2018",
+    "base_code": "T/CAMET 04011.3",
+    "std_type": "T/CAMET",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04011.8-2018",
+    "base_code": "T/CAMET 04011.8",
+    "std_type": "T/CAMET",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04014-2019",
+    "base_code": "T/CAMET 04014",
+    "std_type": "T/CAMET",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04018.4-2021",
+    "base_code": "T/CAMET 04018.4",
+    "std_type": "T/CAMET",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1492-2017",
+    "base_code": "TB/T 1492",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1528.4-2018",
+    "base_code": "TB/T 1528.4",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.5-2024",
+    "base_code": "TB/T 2075.5",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2476.2-2017",
+    "base_code": "TB/T 2476.2",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2476"
+  },
+  {
+    "standard_code": "TB/T 2951.1-2019",
+    "base_code": "TB/T 2951.1",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2951.2-2018",
+    "base_code": "TB/T 2951.2",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2993.2-2016",
+    "base_code": "TB/T 2993.2",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3025-2016",
+    "base_code": "TB/T 3025",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3061-2016",
+    "base_code": "TB/T 3061",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3112.5-2017",
+    "base_code": "TB/T 3112.5",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3145-2018",
+    "base_code": "TB/T 3145",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3367-2016",
+    "base_code": "TB/T 3367",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3580-2022",
+    "base_code": "TB/T 3580",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3594-2024",
+    "base_code": "TB/T 3594",
+    "std_type": "TB/T",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 292-2014",
+    "base_code": "TJ/CL 292",
+    "std_type": "TJ/CL",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 617-2025",
+    "base_code": "TJ/CL 617",
+    "std_type": "TJ/CL",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 185-2016",
+    "base_code": "TJ/DW 185",
+    "std_type": "TJ/DW",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 226-2019",
+    "base_code": "TJ/DW 226",
+    "std_type": "TJ/DW",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 244-2022",
+    "base_code": "TJ/DW 244",
+    "std_type": "TJ/DW",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 055-2014",
+    "base_code": "TJ/JW 055",
+    "std_type": "TJ/JW",
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 6,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CJ/T 482-2015",
+    "base_code": "CJ/T 482",
+    "std_type": "CJ/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 2,
+    "sample_categories_en": "Urban Rail Track Works Products; Urban Rail Transit Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CRCC/T(GW) 003-2025",
+    "base_code": "CRCC/T(GW) 003",
+    "std_type": "CRCC/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 12970.2-2009",
+    "base_code": "GB/T 12970.2",
+    "std_type": "GB/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 10-2023",
+    "base_code": "Q/CR 10",
+    "std_type": "Q/CR",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1053-2025",
+    "base_code": "Q/CR 1053",
+    "std_type": "Q/CR",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1056-2025",
+    "base_code": "Q/CR 1056",
+    "std_type": "Q/CR",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 517.2-2023",
+    "base_code": "Q/CR 517.2",
+    "std_type": "Q/CR",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 518-2016",
+    "base_code": "Q/CR 518",
+    "std_type": "Q/CR",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 703-2019",
+    "base_code": "Q/CR 703",
+    "std_type": "Q/CR",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 744-2020/XG1-2025",
+    "base_code": "Q/CR 744",
+    "std_type": "Q/CR",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 896-2022",
+    "base_code": "Q/CR 896",
+    "std_type": "Q/CR",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04004.6-2018",
+    "base_code": "T/CAMET 04004.6",
+    "std_type": "T/CAMET",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04011.4-2018",
+    "base_code": "T/CAMET 04011.4",
+    "std_type": "T/CAMET",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1718.2-2017",
+    "base_code": "TB/T 1718.2",
+    "std_type": "TB/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1978-2018",
+    "base_code": "TB/T 1978",
+    "std_type": "TB/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2075.7-2024",
+    "base_code": "TB/T 2075.7",
+    "std_type": "TB/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2296-2019",
+    "base_code": "TB/T 2296",
+    "std_type": "TB/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 2,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Signaling Equipment; Urban Rail Communication and Signaling Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3037-2002",
+    "base_code": "TB/T 3037",
+    "std_type": "TB/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-3037"
+  },
+  {
+    "standard_code": "TB/T 3275-2018",
+    "base_code": "TB/T 3275",
+    "std_type": "TB/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3325-2013",
+    "base_code": "TB/T 3325",
+    "std_type": "TB/T",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 071-2004",
+    "base_code": "TJ/CL 071",
+    "std_type": "TJ/CL",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 286-2014",
+    "base_code": "TJ/CL 286",
+    "std_type": "TJ/CL",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 609-2025",
+    "base_code": "TJ/CL 609",
+    "std_type": "TJ/CL",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 227-2019",
+    "base_code": "TJ/DW 227",
+    "std_type": "TJ/DW",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/GW 172-2021",
+    "base_code": "TJ/GW 172",
+    "std_type": "TJ/GW",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/GW 173-2021",
+    "base_code": "TJ/GW 173",
+    "std_type": "TJ/GW",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 029-2014",
+    "base_code": "TJ/JW 029",
+    "std_type": "TJ/JW",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 040-2014",
+    "base_code": "TJ/JW 040",
+    "std_type": "TJ/JW",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 041-2014",
+    "base_code": "TJ/JW 041",
+    "std_type": "TJ/JW",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 042-2014",
+    "base_code": "TJ/JW 042",
+    "std_type": "TJ/JW",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 054-2014",
+    "base_code": "TJ/JW 054",
+    "std_type": "TJ/JW",
+    "active_cert_count": 5,
+    "certified_manufacturer_count": 5,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CRCC/T(GW) 002-2025",
+    "base_code": "CRCC/T(GW) 002",
+    "std_type": "CRCC/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 25122.1-2018",
+    "base_code": "GB/T 25122.1",
+    "std_type": "GB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 25122.3-2018",
+    "base_code": "GB/T 25122.3",
+    "std_type": "GB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 38695-2020",
+    "base_code": "GB/T 38695",
+    "std_type": "GB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 5223-2014",
+    "base_code": "GB/T 5223",
+    "std_type": "GB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1037-2024",
+    "base_code": "Q/CR 1037",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1058-2025",
+    "base_code": "Q/CR 1058",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1059-2025",
+    "base_code": "Q/CR 1059",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1101-2025",
+    "base_code": "Q/CR 1101",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 465.8-2014",
+    "base_code": "Q/CR 465.8",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 467-2014",
+    "base_code": "Q/CR 467",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 485-2015",
+    "base_code": "Q/CR 485",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 486-2015",
+    "base_code": "Q/CR 486",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 489-2020/XG1-2026",
+    "base_code": "Q/CR 489",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 510-2016",
+    "base_code": "Q/CR 510",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 517.2-2023/XG1-2025",
+    "base_code": "Q/CR 517.2",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 548.2-2016",
+    "base_code": "Q/CR 548.2",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 623-2017",
+    "base_code": "Q/CR 623",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 715-2019/XG1-2024",
+    "base_code": "Q/CR 715",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 788-2020",
+    "base_code": "Q/CR 788",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 890-2022",
+    "base_code": "Q/CR 890",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 894-2022/XG1-2022",
+    "base_code": "Q/CR 894",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 900-2022",
+    "base_code": "Q/CR 900",
+    "std_type": "Q/CR",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04002.1-2018",
+    "base_code": "T/CAMET 04002.1",
+    "std_type": "T/CAMET",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products; Urban Rail Vehicles and Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04002.2-2018",
+    "base_code": "T/CAMET 04002.2",
+    "std_type": "T/CAMET",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products; Urban Rail Vehicles and Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04004.4-2018",
+    "base_code": "T/CAMET 04004.4",
+    "std_type": "T/CAMET",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products; Urban Rail Vehicles and Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04011.5-2018",
+    "base_code": "T/CAMET 04011.5",
+    "std_type": "T/CAMET",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04018.1-2019",
+    "base_code": "T/CAMET 04018.1",
+    "std_type": "T/CAMET",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04018.2-2019",
+    "base_code": "T/CAMET 04018.2",
+    "std_type": "T/CAMET",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04018.3-2019",
+    "base_code": "T/CAMET 04018.3",
+    "std_type": "T/CAMET",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1780-2023",
+    "base_code": "TB/T 1780",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Track Works Products; Urban Rail Transit Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1842.3-2016",
+    "base_code": "TB/T 1842.3",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2333-2010",
+    "base_code": "TB/T 2333",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Heavy Track Maintenance Machinery Components; Railway Track Maintenance Machinery",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2843-2015",
+    "base_code": "TB/T 2843",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3090-2004",
+    "base_code": "TB/T 3090",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3225-2010",
+    "base_code": "TB/T 3225",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3307.8-2014",
+    "base_code": "TB/T 3307.8",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3386-2023",
+    "base_code": "TB/T 3386",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3434-2016",
+    "base_code": "TB/T 3434",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3471-2016",
+    "base_code": "TB/T 3471",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3486-2017",
+    "base_code": "TB/T 3486",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3545-2019",
+    "base_code": "TB/T 3545",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 447-2020",
+    "base_code": "TB/T 447",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Track Works Products; Urban Rail Transit Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 60-2014",
+    "base_code": "TB/T 60",
+    "std_type": "TB/T",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Locomotive and Rolling Stock Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 155-2006",
+    "base_code": "TJ/CL 155",
+    "std_type": "TJ/CL",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 411-2014",
+    "base_code": "TJ/CL 411",
+    "std_type": "TJ/CL",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 435-2015",
+    "base_code": "TJ/CL 435",
+    "std_type": "TJ/CL",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 509-2016",
+    "base_code": "TJ/CL 509",
+    "std_type": "TJ/CL",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 510-2016",
+    "base_code": "TJ/CL 510",
+    "std_type": "TJ/CL",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 046-2017",
+    "base_code": "TJ/DW 046",
+    "std_type": "TJ/DW",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 046A-2019",
+    "base_code": "TJ/DW 046A",
+    "std_type": "TJ/DW",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 047-2009",
+    "base_code": "TJ/DW 047",
+    "std_type": "TJ/DW",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 171-2014",
+    "base_code": "TJ/DW 171",
+    "std_type": "TJ/DW",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 243-2021",
+    "base_code": "TJ/DW 243",
+    "std_type": "TJ/DW",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/GW 152-2016",
+    "base_code": "TJ/GW 152",
+    "std_type": "TJ/GW",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 037-2014",
+    "base_code": "TJ/JW 037",
+    "std_type": "TJ/JW",
+    "active_cert_count": 4,
+    "certified_manufacturer_count": 4,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CZJS/T 0028-2015",
+    "base_code": "CZJS/T 0028",
+    "std_type": "CZJS/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CZJS/T 0029-2015",
+    "base_code": "CZJS/T 0029",
+    "std_type": "CZJS/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CZJS/T 0030-2015",
+    "base_code": "CZJS/T 0030",
+    "std_type": "CZJS/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CZJS/T 0031-2015",
+    "base_code": "CZJS/T 0031",
+    "std_type": "CZJS/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 22082-2024",
+    "base_code": "GB/T 22082",
+    "std_type": "GB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Track Works Products; Urban Rail Transit Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 5223-2025",
+    "base_code": "GB/T 5223",
+    "std_type": "GB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1006-2023",
+    "base_code": "Q/CR 1006",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1015-2024",
+    "base_code": "Q/CR 1015",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1055-2025",
+    "base_code": "Q/CR 1055",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 560-2017",
+    "base_code": "Q/CR 560",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 1,
+    "rule_count": 2,
+    "sample_categories_en": "EMU Components; Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 585-2017",
+    "base_code": "Q/CR 585",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 591-2017",
+    "base_code": "Q/CR 591",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 614-2017",
+    "base_code": "Q/CR 614",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 614-2017/XG1-2024",
+    "base_code": "Q/CR 614",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 644-2018",
+    "base_code": "Q/CR 644",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 810-2021",
+    "base_code": "Q/CR 810",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 1,
+    "rule_count": 2,
+    "sample_categories_en": "EMU Components; Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 888-2022/XG1-2022",
+    "base_code": "Q/CR 888",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 889-2022",
+    "base_code": "Q/CR 889",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 897-2022",
+    "base_code": "Q/CR 897",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 898-2022",
+    "base_code": "Q/CR 898",
+    "std_type": "Q/CR",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04010-2018",
+    "base_code": "T/CAMET 04010",
+    "std_type": "T/CAMET",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04011-2018",
+    "base_code": "T/CAMET 04011",
+    "std_type": "T/CAMET",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04011.6-2018",
+    "base_code": "T/CAMET 04011.6",
+    "std_type": "T/CAMET",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 2,
+    "sample_categories_en": "Safety Control Products; Urban Rail Safety Control Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CCTAS 132-2024",
+    "base_code": "T/CCTAS 132",
+    "std_type": "T/CCTAS",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1400.1-2016",
+    "base_code": "TB/T 1400.1",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2235-2016",
+    "base_code": "TB/T 2235",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2657-2016",
+    "base_code": "TB/T 2657",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2708-2023",
+    "base_code": "TB/T 2708",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 1,
+    "rule_count": 2,
+    "sample_categories_en": "EMU Components; Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2817-2018",
+    "base_code": "TB/T 2817",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2845.1-2019",
+    "base_code": "TB/T 2845.1",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3005-2008",
+    "base_code": "TB/T 3005",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3017.1-2016",
+    "base_code": "TB/T 3017.1",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3087-2016",
+    "base_code": "TB/T 3087",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Locomotive and Rolling Stock Components; General-Purpose Railway Rolling Stock Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3193-2016",
+    "base_code": "TB/T 3193",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3353-2014",
+    "base_code": "TB/T 3353",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3401-2015",
+    "base_code": "TB/T 3401",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3470.2-2025",
+    "base_code": "TB/T 3470.2",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3504-2018",
+    "base_code": "TB/T 3504",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3518-2018",
+    "base_code": "TB/T 3518",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3579-2022",
+    "base_code": "TB/T 3579",
+    "std_type": "TB/T",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 461-2016",
+    "base_code": "TJ/CL 461",
+    "std_type": "TJ/CL",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 205-2019",
+    "base_code": "TJ/DW 205",
+    "std_type": "TJ/DW",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/GD 020-2014",
+    "base_code": "TJ/GD 020",
+    "std_type": "TJ/GD",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 032-2014",
+    "base_code": "TJ/JW 032",
+    "std_type": "TJ/JW",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 2,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 036-2014",
+    "base_code": "TJ/JW 036",
+    "std_type": "TJ/JW",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 043-2014",
+    "base_code": "TJ/JW 043",
+    "std_type": "TJ/JW",
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1052-2025",
+    "base_code": "Q/CR 1052",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1054-2025",
+    "base_code": "Q/CR 1054",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1124-2025",
+    "base_code": "Q/CR 1124",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 492-2016",
+    "base_code": "Q/CR 492",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 595-2022",
+    "base_code": "Q/CR 595",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 645-2018",
+    "base_code": "Q/CR 645",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 850-2021",
+    "base_code": "Q/CR 850",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 887-2022",
+    "base_code": "Q/CR 887",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 892-2022",
+    "base_code": "Q/CR 892",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 893-2022",
+    "base_code": "Q/CR 893",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 905-2022",
+    "base_code": "Q/CR 905",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 979.14-2023",
+    "base_code": "Q/CR 979.14",
+    "std_type": "Q/CR",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 13006.2-2023",
+    "base_code": "T/CAMET 13006.2",
+    "std_type": "T/CAMET",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway and Urban Rail New-Energy Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1010-2016",
+    "base_code": "TB/T 1010",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1013-2011",
+    "base_code": "TB/T 1013",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1027.2-2015",
+    "base_code": "TB/T 1027.2",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1869.2-2013",
+    "base_code": "TB/T 1869.2",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-1869"
+  },
+  {
+    "standard_code": "TB/T 2075.14-2024",
+    "base_code": "TB/T 2075.14",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-2075"
+  },
+  {
+    "standard_code": "TB/T 2306-2020",
+    "base_code": "TB/T 2306",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2710.2-2015",
+    "base_code": "TB/T 2710.2",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products; Urban Rail Vehicles and Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2775.1-2005",
+    "base_code": "TB/T 2775.1",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Transport Packaging and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2775.2-2005",
+    "base_code": "TB/T 2775.2",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Transport Packaging and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2845.2-2018",
+    "base_code": "TB/T 2845.2",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2887-2022",
+    "base_code": "TB/T 2887",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2920-2023",
+    "base_code": "TB/T 2920",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3100.2-2017",
+    "base_code": "TB/T 3100.2",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3110-2018",
+    "base_code": "TB/T 3110",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3113-2015",
+    "base_code": "TB/T 3113",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 1,
+    "rule_count": 2,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3143-2018",
+    "base_code": "TB/T 3143",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3197-2018",
+    "base_code": "TB/T 3197",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3200-2015",
+    "base_code": "TB/T 3200",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3204-2018",
+    "base_code": "TB/T 3204",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3324-2021",
+    "base_code": "TB/T 3324",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3553-2019",
+    "base_code": "TB/T 3553",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 46-2020",
+    "base_code": "TB/T 46",
+    "std_type": "TB/T",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 030-1998",
+    "base_code": "TJ/CL 030",
+    "std_type": "TJ/CL",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 070-2004",
+    "base_code": "TJ/CL 070",
+    "std_type": "TJ/CL",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 131-2006",
+    "base_code": "TJ/CL 131",
+    "std_type": "TJ/CL",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 132-2006",
+    "base_code": "TJ/CL 132",
+    "std_type": "TJ/CL",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 311-2014",
+    "base_code": "TJ/CL 311",
+    "std_type": "TJ/CL",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 464-2016",
+    "base_code": "TJ/CL 464",
+    "std_type": "TJ/CL",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 270-2026",
+    "base_code": "TJ/DW 270",
+    "std_type": "TJ/DW",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 056-2014",
+    "base_code": "TJ/JW 056",
+    "std_type": "TJ/JW",
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "CRCC/T 007-2018",
+    "base_code": "CRCC/T 007",
+    "std_type": "CRCC/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Transit Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 21413.4-2023",
+    "base_code": "GB/T 21413.4",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 21561.1-2018",
+    "base_code": "GB/T 21561.1",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/gb-t-21561"
+  },
+  {
+    "standard_code": "GB/T 25020.4-2016",
+    "base_code": "GB/T 25020.4",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Traction Power Supply Equipment and Fittings",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/gb-t-25020"
+  },
+  {
+    "standard_code": "GB/T 25120-2023",
+    "base_code": "GB/T 25120",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 25123.2-2018",
+    "base_code": "GB/T 25123.2",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 25123.4-2015",
+    "base_code": "GB/T 25123.4",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Vehicles and Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 28792-2012",
+    "base_code": "GB/T 28792",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Communication Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 30489-2014",
+    "base_code": "GB/T 30489",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 34575-2023",
+    "base_code": "GB/T 34575",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "GB/T 36287-2018",
+    "base_code": "GB/T 36287",
+    "std_type": "GB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway and Urban Rail New-Energy Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 1061-2025",
+    "base_code": "Q/CR 1061",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 507-2016",
+    "base_code": "Q/CR 507",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 517.2-2016",
+    "base_code": "Q/CR 517.2",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 521-2016",
+    "base_code": "Q/CR 521",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 568-2017/XG2-2025",
+    "base_code": "Q/CR 568",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 574-2017",
+    "base_code": "Q/CR 574",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 635-2018",
+    "base_code": "Q/CR 635",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 635-2018/XG1-2023",
+    "base_code": "Q/CR 635",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 652-2018",
+    "base_code": "Q/CR 652",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 672-2024",
+    "base_code": "Q/CR 672",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 677-2018",
+    "base_code": "Q/CR 677",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 678-2018",
+    "base_code": "Q/CR 678",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "Q/CR 891-2022",
+    "base_code": "Q/CR 891",
+    "std_type": "Q/CR",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04003-2018",
+    "base_code": "T/CAMET 04003",
+    "std_type": "T/CAMET",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04004.10-2018",
+    "base_code": "T/CAMET 04004.10",
+    "std_type": "T/CAMET",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Vehicles and Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CAMET 04004.9-2018",
+    "base_code": "T/CAMET 04004.9",
+    "std_type": "T/CAMET",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "T/CNESA 1202-2020",
+    "base_code": "T/CNESA 1202",
+    "std_type": "T/CNESA",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway and Urban Rail New-Energy Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1842.1-2002",
+    "base_code": "TB/T 1842.1",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 1869.3-2013",
+    "base_code": "TB/T 1869.3",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": "https://www.chinarailgrid.com/standards/tb-t-1869"
+  },
+  {
+    "standard_code": "TB/T 2219-2005",
+    "base_code": "TB/T 2219",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Electrical Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2331-2013",
+    "base_code": "TB/T 2331",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2673-2016",
+    "base_code": "TB/T 2673",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2710.1-2015",
+    "base_code": "TB/T 2710.1",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Transit Rolling Stock Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2860.2-2020",
+    "base_code": "TB/T 2860.2",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2899-2005",
+    "base_code": "TB/T 2899",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Maintenance Tools and Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 2989-2023",
+    "base_code": "TB/T 2989",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3069-2021",
+    "base_code": "TB/T 3069",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3080-2014",
+    "base_code": "TB/T 3080",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Urban Rail Track Works Products",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3113.1-2019",
+    "base_code": "TB/T 3113.1",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3217-2009",
+    "base_code": "TB/T 3217",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3315-2024",
+    "base_code": "TB/T 3315",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3392-2015",
+    "base_code": "TB/T 3392",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TB/T 3467-2016",
+    "base_code": "TB/T 3467",
+    "std_type": "TB/T",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 061-2003",
+    "base_code": "TJ/CL 061",
+    "std_type": "TJ/CL",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 259-2013",
+    "base_code": "TJ/CL 259",
+    "std_type": "TJ/CL",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 316-2014",
+    "base_code": "TJ/CL 316",
+    "std_type": "TJ/CL",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 318-2014",
+    "base_code": "TJ/CL 318",
+    "std_type": "TJ/CL",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 325-2014",
+    "base_code": "TJ/CL 325",
+    "std_type": "TJ/CL",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 326-2014",
+    "base_code": "TJ/CL 326",
+    "std_type": "TJ/CL",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "EMU Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 541-2018",
+    "base_code": "TJ/CL 541",
+    "std_type": "TJ/CL",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/CL 553-2018",
+    "base_code": "TJ/CL 553",
+    "std_type": "TJ/CL",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Vehicle Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 184-2016",
+    "base_code": "TJ/DW 184",
+    "std_type": "TJ/DW",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/DW 200-2018",
+    "base_code": "TJ/DW 200",
+    "std_type": "TJ/DW",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Signaling Equipment",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/GW 143-2015",
+    "base_code": "TJ/GW 143",
+    "std_type": "TJ/GW",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/GW 171-2021",
+    "base_code": "TJ/GW 171",
+    "std_type": "TJ/GW",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Track Components and Fittings",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 004-2013",
+    "base_code": "TJ/JW 004",
+    "std_type": "TJ/JW",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Components",
+    "chinarailgrid_hub_url": ""
+  },
+  {
+    "standard_code": "TJ/JW 030-2014",
+    "base_code": "TJ/JW 030",
+    "std_type": "TJ/JW",
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "rule_count": 1,
+    "sample_categories_en": "Railway Locomotive Electrical Equipment",
+    "chinarailgrid_hub_url": ""
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "category_code": "03",
+    "category_zh": "03铁路机车零部件",
+    "category_en": "Railway Locomotive Components",
+    "rule_count": 16,
+    "active_cert_count": 182,
+    "certified_manufacturer_count": 71,
+    "top_standards": "TJ/JW 034-2014; TJ/JW 033-2017; TJ/JW 038-2014; TJ/JW 044-2014; TB/T 2591-2007"
+  },
+  {
+    "category_code": "05",
+    "category_zh": "05铁路机车电气装置",
+    "category_en": "Railway Locomotive Electrical Equipment",
+    "rule_count": 12,
+    "active_cert_count": 30,
+    "certified_manufacturer_count": 16,
+    "top_standards": "TB/T 3061-2016; GB/T 25122.1-2018; GB/T 25122.3-2018; TJ/JW 032-2014; TB/T 3197-2018"
+  },
+  {
+    "category_code": "06",
+    "category_zh": "06铁路车辆零部件",
+    "category_en": "Railway Vehicle Components",
+    "rule_count": 55,
+    "active_cert_count": 462,
+    "certified_manufacturer_count": 162,
+    "top_standards": "TB/T 3104.1-2020; TJ/CL 592-2022; TJ/CL 252.1-2012; TB/T 1491-2015; TB/T 1979-2023"
+  },
+  {
+    "category_code": "07",
+    "category_zh": "07铁路车辆电器部件",
+    "category_en": "Railway Vehicle Electrical Components",
+    "rule_count": 1,
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "top_standards": "TB/T 2219-2005"
+  },
+  {
+    "category_code": "08",
+    "category_zh": "08机车车辆部件",
+    "category_en": "Locomotive and Rolling Stock Components",
+    "rule_count": 2,
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 4,
+    "top_standards": "TB/T 60-2014; TB/T 3087-2016"
+  },
+  {
+    "category_code": "08",
+    "category_zh": "08铁路机车车辆通用零部件",
+    "category_en": "General-Purpose Railway Rolling Stock Components",
+    "rule_count": 1,
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "top_standards": "TB/T 3087-2016"
+  },
+  {
+    "category_code": "09",
+    "category_zh": "09动车组零部件",
+    "category_en": "EMU Components",
+    "rule_count": 13,
+    "active_cert_count": 339,
+    "certified_manufacturer_count": 66,
+    "top_standards": "TJ/CL 284-2014; TJ/CL 310-2014; TJ/CL 275A-2024; TJ/CL 328-2014; TJ/CL 307-2019"
+  },
+  {
+    "category_code": "10",
+    "category_zh": "10动车组电气装置",
+    "category_en": "EMU Electrical Equipment",
+    "rule_count": 6,
+    "active_cert_count": 9,
+    "certified_manufacturer_count": 7,
+    "top_standards": "TJ/CL 311-2014; GB/T 25123.2-2018; TJ/CL 316-2014; TJ/CL 318-2014; TJ/CL 325-2014"
+  },
+  {
+    "category_code": "11",
+    "category_zh": "11铁路信号设备",
+    "category_en": "Railway Signaling Equipment",
+    "rule_count": 50,
+    "active_cert_count": 666,
+    "certified_manufacturer_count": 137,
+    "top_standards": "Q/CR 716-2019; TB/T 3485-2017; TB/T 3100.1-2017; TB/T 2311-2017; TB/T 3027-2015"
+  },
+  {
+    "category_code": "12",
+    "category_zh": "12铁路通信设备",
+    "category_en": "Railway Communication Equipment",
+    "rule_count": 16,
+    "active_cert_count": 136,
+    "certified_manufacturer_count": 49,
+    "top_standards": "Q/CR 575-2022; Q/CR 651.1-2018; TB/T 3375-2018; Q/CR 651.1-2018/XG1-2020; TB/T 3201-2015"
+  },
+  {
+    "category_code": "13",
+    "category_zh": "13铁路线上构件、配件",
+    "category_en": "Railway Track Components and Fittings",
+    "rule_count": 38,
+    "active_cert_count": 1930,
+    "certified_manufacturer_count": 566,
+    "top_standards": "TB/T 3065-2020; Q/CR 562.2-2017; Q/CR 562.2-2017/XG-2018; TB/T 1495-2020; Q/CR 749.3-2020"
+  },
+  {
+    "category_code": "14",
+    "category_zh": "14铁路线路养护机具",
+    "category_en": "Railway Track Maintenance Tools and Equipment",
+    "rule_count": 4,
+    "active_cert_count": 68,
+    "certified_manufacturer_count": 18,
+    "top_standards": "TJ/GW 036-2005; Q/CR 885-2022; Q/CR 886-2022; Q/CR 896-2022; Q/CR 788-2020"
+  },
+  {
+    "category_code": "15",
+    "category_zh": "15铁道牵引供电设备、器材",
+    "category_en": "Railway Traction Power Supply Equipment and Fittings",
+    "rule_count": 23,
+    "active_cert_count": 1007,
+    "certified_manufacturer_count": 179,
+    "top_standards": "TB/T 2809-2017; TB/T 2075.3-2024; TB/T 2075.4-2024; TB/T 2075.1-2024; TB/T 2075.6-2024"
+  },
+  {
+    "category_code": "16",
+    "category_zh": "16铁路运输包装及设备",
+    "category_en": "Railway Transport Packaging and Devices",
+    "rule_count": 3,
+    "active_cert_count": 26,
+    "certified_manufacturer_count": 17,
+    "top_standards": "TB/T 2973.1-2024; TJ/CW 005A-2026; Q/CR 901-2022; TJ/CW 005-2015; TB/T 1941-2013"
+  },
+  {
+    "category_code": "16",
+    "category_zh": "16铁路运输包装及装备",
+    "category_en": "Railway Transport Packaging and Equipment",
+    "rule_count": 3,
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 9,
+    "top_standards": "TB/T 1941-2013; TB/T 2775.1-2005; TB/T 2775.2-2005"
+  },
+  {
+    "category_code": "17",
+    "category_zh": "17大型养路机械零部件",
+    "category_en": "Heavy Track Maintenance Machinery Components",
+    "rule_count": 1,
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "top_standards": "TB/T 2333-2010"
+  },
+  {
+    "category_code": "17",
+    "category_zh": "17铁路养路机械",
+    "category_en": "Railway Track Maintenance Machinery",
+    "rule_count": 1,
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "top_standards": "TB/T 2333-2010"
+  },
+  {
+    "category_code": "51",
+    "category_zh": "51城市轨道交通机车辆产品",
+    "category_en": "Urban Rail Transit Rolling Stock Products",
+    "rule_count": 19,
+    "active_cert_count": 48,
+    "certified_manufacturer_count": 13,
+    "top_standards": "T/CAMET 04004.8-2018; T/CAMET 04004.7-2018; T/CAMET 04014-2019; T/CAMET 04004.6-2018; T/CAMET 04002.1-2018"
+  },
+  {
+    "category_code": "51",
+    "category_zh": "51城轨车辆及零部件",
+    "category_en": "Urban Rail Vehicles and Components",
+    "rule_count": 10,
+    "active_cert_count": 13,
+    "certified_manufacturer_count": 7,
+    "top_standards": "T/CAMET 04004.7-2018; T/CAMET 04004.8-2018; GB/T 25123.4-2015; T/CAMET 04002.1-2018; T/CAMET 04002.2-2018"
+  },
+  {
+    "category_code": "52",
+    "category_zh": "52城轨牵引供电产品",
+    "category_en": "Urban Rail Traction Power Supply Products",
+    "rule_count": 6,
+    "active_cert_count": 57,
+    "certified_manufacturer_count": 16,
+    "top_standards": "TB/T 3199.2-2018; TB/T 3252-2022"
+  },
+  {
+    "category_code": "52",
+    "category_zh": "52城市轨道交通牵引供电产品",
+    "category_en": "Urban Rail Transit Traction Power Supply Products",
+    "rule_count": 4,
+    "active_cert_count": 24,
+    "certified_manufacturer_count": 7,
+    "top_standards": "TB/T 3199.2-2018; TB/T 3252-2022"
+  },
+  {
+    "category_code": "53",
+    "category_zh": "53城轨工务产品",
+    "category_en": "Urban Rail Track Works Products",
+    "rule_count": 9,
+    "active_cert_count": 91,
+    "certified_manufacturer_count": 50,
+    "top_standards": "TB/T 3065-2020; TB/T 1495-2020; TB/T 3570-2021; TB/T 412-2020; TB/T 3320-2013"
+  },
+  {
+    "category_code": "53",
+    "category_zh": "53城市轨道交通工务产品",
+    "category_en": "Urban Rail Transit Track Works Products",
+    "rule_count": 6,
+    "active_cert_count": 16,
+    "certified_manufacturer_count": 7,
+    "top_standards": "TB/T 412-2020; CJ/T 482-2015; TB/T 1780-2023; TB/T 447-2020; CRCC/T 007-2018"
+  },
+  {
+    "category_code": "54",
+    "category_zh": "54城轨通信信号产品",
+    "category_en": "Urban Rail Communication and Signaling Products",
+    "rule_count": 1,
+    "active_cert_count": 1,
+    "certified_manufacturer_count": 1,
+    "top_standards": "TB/T 2296-2019"
+  },
+  {
+    "category_code": "55",
+    "category_zh": "55城际车站设备",
+    "category_en": "Intercity Railway Station Equipment",
+    "rule_count": 1,
+    "active_cert_count": 8,
+    "certified_manufacturer_count": 3,
+    "top_standards": ""
+  },
+  {
+    "category_code": "55",
+    "category_zh": "55城市轨道交通车站设备",
+    "category_en": "Urban Rail Transit Station Equipment",
+    "rule_count": 1,
+    "active_cert_count": 6,
+    "certified_manufacturer_count": 2,
+    "top_standards": "CJ/T 236-2022"
+  },
+  {
+    "category_code": "56",
+    "category_zh": "56城轨安全控制类产品",
+    "category_en": "Urban Rail Safety Control Products",
+    "rule_count": 1,
+    "active_cert_count": 21,
+    "certified_manufacturer_count": 4,
+    "top_standards": "T/CAMET 04012-2018; T/CAMET 04010.1-2018; T/CAMET 04010.2-2018; T/CAMET 04011.7-2018; CJ/T 407-2012"
+  },
+  {
+    "category_code": "56",
+    "category_zh": "56安全控制类",
+    "category_en": "Safety Control Products",
+    "rule_count": 2,
+    "active_cert_count": 20,
+    "certified_manufacturer_count": 4,
+    "top_standards": "T/CAMET 04012-2018; T/CAMET 04010.1-2018; T/CAMET 04010.2-2018; T/CAMET 04011.7-2018; T/CAMET 04011.2-2018"
+  },
+  {
+    "category_code": "57",
+    "category_zh": "57铁路/城轨新能源产品",
+    "category_en": "Railway and Urban Rail New-Energy Products",
+    "rule_count": 2,
+    "active_cert_count": 3,
+    "certified_manufacturer_count": 3,
+    "top_standards": "T/CAMET 13006.2-2023; GB/T 36287-2018; T/CNESA 1202-2020"
+  },
+  {
+    "category_code": "UNSPECIFIED",
+    "category_zh": "（公告规则号 22.04.5301，类别待核）",
+    "category_en": "Unclassified (CRCC Notice Rule 22.04.5301)",
+    "rule_count": 0,
+    "active_cert_count": 2,
+    "certified_manufacturer_count": 2,
+    "top_standards": ""
+  }
+]

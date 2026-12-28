@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this CRCC railway product certification registry dataset in engineering documentation, procurement verification, or research, please cite it as below."
+title: "ChinaRailGrid China CRCC Railway Product Certification Registry (Bilingual Open Dataset)"
+type: dataset
+version: "2026.12.1"
+date-released: "2026-12-28"
+license: CC-BY-4.0
+url: "https://www.chinarailgrid.com/crcc-verify"
+repository-code: "https://github.com/chinarailgrid/china-crcc-railway-certification-registry"
+authors:
+  - name: "ChinaRailGrid Standards & Engineering Desk"
+    website: "https://www.chinarailgrid.com/verification"
+keywords:
+  - crcc-certification
+  - chinese-railway-certification
+  - railway-equipment-suppliers
+  - railway-electrification
+  - track-fastening-systems
+  - railway-signaling
+  - rolling-stock-components
+  - urban-rail-transit
+  - tb-t-standards
+  - industrial-procurement
+abstract: "Open bilingual (Chinese/English) machine-readable dataset indexing 5,190 active CRCC railway product certificates across 30 official product categories, 288 named certification rules, 531 normalized technical standards, and 1,208 certified manufacturers (2026-12-28 registry snapshot), with 100% English railway engineering translations and canonical ChinaRailGrid factory and standard hub links."
