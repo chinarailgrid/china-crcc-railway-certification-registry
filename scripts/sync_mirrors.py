@@ -200,6 +200,82 @@ KAGGLE_RESOURCES = [
 ]
 
 
+KAGGLE_TITLE = "China CRCC Railway Product Certification Registry"
+KAGGLE_SUBTITLE = "5,190 Active CRCC Railway Certs, 288 Rules, 531 Standards & 1,208 OEMs"
+KAGGLE_UPDATE_FREQUENCY = "quarterly"
+KAGGLE_KEYWORDS = ["engineering", "transportation", "energy", "tabular", "business"]
+KAGGLE_LICENSES = [{"name": "CC-BY-4.0"}]
+VALID_KAGGLE_FREQUENCIES = {
+    "not specified",
+    "never",
+    "annually",
+    "quarterly",
+    "monthly",
+    "weekly",
+    "daily",
+    "hourly",
+}
+
+
+def build_kaggle_metadata() -> dict:
+    return {
+        "id": KAGGLE_DATASET_SLUG,
+        "title": KAGGLE_TITLE,
+        "subtitle": KAGGLE_SUBTITLE,
+        "description": KAGGLE_DESCRIPTION,
+        "isPrivate": False,
+        "licenses": KAGGLE_LICENSES,
+        "keywords": KAGGLE_KEYWORDS,
+        "expectedUpdateFrequency": KAGGLE_UPDATE_FREQUENCY,
+        "resources": KAGGLE_RESOURCES,
+    }
+
+
+def validate_hf_dry_run() -> None:
+    orig_readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+    card_text = HF_YAML_HEADER + orig_readme.rstrip() + "\n" + HF_QUICKSTART_FOOTER
+    if "https://isot.si/" not in card_text:
+        raise ValueError("HF README card missing https://isot.si/ attribution")
+    for line in HF_YAML_HEADER.splitlines():
+        s = line.strip()
+        if s.startswith("path: "):
+            rel = s.split("path: ", 1)[1].strip()
+            if not (REPO_ROOT / rel).is_file():
+                raise ValueError(f"HF config data file missing: {rel}")
+    try:
+        from huggingface_hub import DatasetCard
+
+        card = DatasetCard(card_text)
+        card.validate()
+    except ImportError:
+        pass
+
+
+def validate_kaggle_dry_run() -> None:
+    import csv
+
+    meta = build_kaggle_metadata()
+    if not (6 <= len(meta["title"]) <= 50):
+        raise ValueError(f"Kaggle title length {len(meta['title'])} outside [6, 50]")
+    if not (20 <= len(meta["subtitle"]) <= 80):
+        raise ValueError(f"Kaggle subtitle length {len(meta['subtitle'])} outside [20, 80]")
+    if meta["expectedUpdateFrequency"] not in VALID_KAGGLE_FREQUENCIES:
+        raise ValueError(f"Invalid Kaggle expectedUpdateFrequency: {meta['expectedUpdateFrequency']}")
+    if "https://isot.si/" not in meta["description"]:
+        raise ValueError("Kaggle description missing https://isot.si/ attribution")
+    if not meta["resources"]:
+        raise ValueError("Kaggle resources list is empty")
+    for res in meta["resources"]:
+        p = REPO_ROOT / res["path"]
+        if not p.is_file():
+            raise ValueError(f"Kaggle resource missing on disk: {res['path']}")
+        with p.open("r", encoding="utf-8", newline="") as f:
+            actual_cols = csv.DictReader(f).fieldnames or []
+        meta_cols = [fld["name"] for fld in res["schema"]["fields"]]
+        if actual_cols != meta_cols:
+            raise ValueError(f"Kaggle column schema mismatch for {res['path']}: {meta_cols} != {actual_cols}")
+
+
 def load_secret(env_var: str, token_file: str | None) -> str:
     val = os.environ.get(env_var, "").strip()
     if val:
@@ -213,8 +289,9 @@ def load_secret(env_var: str, token_file: str | None) -> str:
 
 def sync_huggingface(tag: str | None, message: str, dry_run: bool, token_file: str | None) -> None:
     if dry_run:
+        validate_hf_dry_run()
         has_tok = bool(os.environ.get("HF_TOKEN", "").strip() or (token_file and Path(token_file).exists()))
-        print(f"[DRY-RUN] Hugging Face -> {HF_REPO_ID} (tag={tag}, token_present={has_tok})")
+        print(f"[DRY-RUN] Hugging Face -> {HF_REPO_ID} (tag={tag}, schema=VALID, token_present={has_tok})")
         return
 
     token = load_secret("HF_TOKEN", token_file)
@@ -251,8 +328,13 @@ def sync_huggingface(tag: str | None, message: str, dry_run: bool, token_file: s
 
 def sync_kaggle(message: str, dry_run: bool, token_file: str | None, create_new: bool) -> None:
     if dry_run:
+        validate_kaggle_dry_run()
         has_tok = bool(os.environ.get("KAGGLE_API_TOKEN", "").strip() or (token_file and Path(token_file).exists()))
-        print(f"[DRY-RUN] Kaggle -> {KAGGLE_DATASET_SLUG} (create_new={create_new}, token_present={has_tok})")
+        print(
+            f"[DRY-RUN] Kaggle -> {KAGGLE_DATASET_SLUG} "
+            f"(create_new={create_new}, subtitle_len={len(KAGGLE_SUBTITLE)}, "
+            f"freq={KAGGLE_UPDATE_FREQUENCY}, schema=VALID, token_present={has_tok})"
+        )
         return
 
     token = load_secret("KAGGLE_API_TOKEN", token_file)
@@ -264,16 +346,7 @@ def sync_kaggle(message: str, dry_run: bool, token_file: str | None, create_new:
     with tempfile.TemporaryDirectory(prefix="crg_crcc_kaggle_") as tmp:
         stage = Path(tmp) / "stage"
         shutil.copytree(REPO_ROOT, stage, ignore=shutil.ignore_patterns(".git", "__pycache__", "*.pyc"))
-        meta = {
-            "id": KAGGLE_DATASET_SLUG,
-            "title": "China CRCC Railway Product Certification Registry",
-            "subtitle": "5,190 Active CRCC Railway Certificates, 288 Rules, 531 Standards & 1,208 OEMs (Bilingual CSV/JSON)",
-            "description": KAGGLE_DESCRIPTION,
-            "isPrivate": False,
-            "licenses": [{"name": "Attribution 4.0 International (CC BY 4.0)"}],
-            "keywords": ["engineering", "transportation", "tabular", "business", "manufacturing"],
-            "resources": KAGGLE_RESOURCES,
-        }
+        meta = build_kaggle_metadata()
         (stage / "dataset-metadata.json").write_text(
             json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8"
         )
@@ -291,7 +364,8 @@ def sync_kaggle(message: str, dry_run: bool, token_file: str | None, create_new:
                 dir_mode="zip",
                 quiet=False,
             )
-        print(f"[OK] Kaggle published: {getattr(res, 'url', KAGGLE_DATASET_SLUG)}")
+        api.dataset_metadata_update(KAGGLE_DATASET_SLUG, str(stage))
+        print(f"[OK] Kaggle published & metadata synced: {getattr(res, 'url', KAGGLE_DATASET_SLUG)}")
 
 
 def main() -> int:

@@ -16,7 +16,7 @@ Maintained by **[ChinaRailGrid](https://www.chinarailgrid.com/)** (`华轨电`) 
 | Active (`valid`) CRCC certificates | **5,190** | Snapshot UTC `2026-12-28T02:30:01Z`; `cert_no` 100% unique |
 | Historical (`missing_from_latest`) certs excluded | **229** | Excluded from active CSV/JSON tables (total tracked ledger: `5,419`) |
 | Certified manufacturers (`company_name_zh` / `_en`) | **1,208** | `1,207` linked to live ChinaRailGrid factory profiles (`5,188` certs); `707` hold multiple certs |
-| Official CRCC product categories | **30** | `21` two-digit numeric codes (`03` to `57`) plus `1` unclassified notice category (`22.04.5301`) |
+| Official CRCC product categories | **30** | `30` verbatim designations across `21` two-digit numeric codes (`03` to `57`, including `8` dual-wording pairs) plus `1` notice category (`22.04.5301`) |
 | Named CRCC certification rules | **288** | 100% English-translated; covers `5,188` certs (`2` notice-only certs omit rule titles upstream) |
 | Normalized technical standards cited | **531** | Across `15` prefixes (`TB/T`, `Q/CR`, `TJ/CL`, `T/CAMET`, `GB/T`, etc.); `47` matched to `18` ChinaRailGrid hubs |
 | Certificate issue date span | `2021-12-29` to `2026-12-23` | 100% ISO-8601 (`YYYY-MM-DD`) |

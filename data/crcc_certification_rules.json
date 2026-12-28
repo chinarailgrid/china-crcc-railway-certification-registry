@@ -540,7 +540,7 @@
   },
   {
     "rule_name_zh": "铁路货车制动圆销、扁孔圆销",
-    "rule_name_en": "Railway Freight Car Brake Pins and Flat-Keyed Brake Pins",
+    "rule_name_en": "Railway Freight Car Round Brake Pins and Slotted-Hole Brake Pins",
     "category_code": "06",
     "category_zh": "06铁路车辆零部件",
     "category_en": "Railway Vehicle Components",
@@ -573,7 +573,7 @@
   },
   {
     "rule_name_zh": "铁路货车敞车车门",
-    "rule_name_en": "Railway Freight Open-Top Wagon Doors",
+    "rule_name_en": "Railway Freight Car Open-Top (Gondola) Doors",
     "category_code": "06",
     "category_zh": "06铁路车辆零部件",
     "category_en": "Railway Vehicle Components",
@@ -683,7 +683,7 @@
   },
   {
     "rule_name_zh": "铁道货车组合式制动梁",
-    "rule_name_en": "Railway Freight Car Composite Brake Beams",
+    "rule_name_en": "Railway Freight Car Combined Brake Beams",
     "category_code": "06",
     "category_zh": "06铁路车辆零部件",
     "category_en": "Railway Vehicle Components",
@@ -749,7 +749,7 @@
   },
   {
     "rule_name_zh": "铁路货车组合式制动梁用滑块磨耗套",
-    "rule_name_en": "Railway Freight Car Composite Brake-Beam Slider Wear Sleeves",
+    "rule_name_en": "Slider Wear Sleeves for Railway Freight Car Combined Brake Beams",
     "category_code": "06",
     "category_zh": "06铁路车辆零部件",
     "category_en": "Railway Vehicle Components",
@@ -804,7 +804,7 @@
   },
   {
     "rule_name_zh": "铁道货车制动梁用闸瓦托",
-    "rule_name_en": "Railway Freight Car Brake-Beam Brake-Shoe Heads",
+    "rule_name_en": "Brake Heads for Railway Freight Car Brake Beams",
     "category_code": "06",
     "category_zh": "06铁路车辆零部件",
     "category_en": "Railway Vehicle Components",
@@ -881,7 +881,7 @@
   },
   {
     "rule_name_zh": "铁路货车转向架摇动座",
-    "rule_name_en": "Railway Freight Car Bogie Swing Seats",
+    "rule_name_en": "Railway Freight Car Bogie Swing-Motion Rocker Seats",
     "category_code": "06",
     "category_zh": "06铁路车辆零部件",
     "category_en": "Railway Vehicle Components",
@@ -903,7 +903,7 @@
   },
   {
     "rule_name_zh": "铁路货车钩缓磨耗板和制动管尼龙卡垫",
-    "rule_name_en": "Railway Freight Car Draft-Gear Wear Plates and Brake-Pipe Nylon Clamps",
+    "rule_name_en": "Railway Freight Car Coupler/Draft-Gear Wear Plates and Brake-Pipe Nylon Clamp Pads",
     "category_code": "06",
     "category_zh": "06铁路车辆零部件",
     "category_en": "Railway Vehicle Components",
@@ -2168,7 +2168,7 @@
   },
   {
     "rule_name_zh": "钢轨伸缩调节器",
-    "rule_name_en": "Rail Expansion Joints (BREJ)",
+    "rule_name_en": "Rail Expansion Joints (REJ)",
     "category_code": "13",
     "category_zh": "13铁路线上构件、配件",
     "category_en": "Railway Track Components and Fittings",
@@ -2311,7 +2311,7 @@
   },
   {
     "rule_name_zh": "钢轨整修机械",
-    "rule_name_en": "Rail Grinding and Reprofiling Machinery",
+    "rule_name_en": "Rail Reconditioning and Repair Machinery",
     "category_code": "14",
     "category_zh": "14铁路线路养护机具",
     "category_en": "Railway Track Maintenance Tools and Equipment",
@@ -2531,7 +2531,7 @@
   },
   {
     "rule_name_zh": "电气化铁路接触网用绝缘器",
-    "rule_name_en": "Electrified Railway OCS Insulators and Sectioning Devices",
+    "rule_name_en": "Electrified Railway OCS Phase-Break and Section Insulators",
     "category_code": "15",
     "category_zh": "15铁道牵引供电设备、器材",
     "category_en": "Railway Traction Power Supply Equipment and Fittings",
@@ -2773,7 +2773,7 @@
   },
   {
     "rule_name_zh": "城市轨道交通 制动系统（制动控制装置）",
-    "rule_name_en": "Urban Rail Transit Brake Systems: Brake Control Units",
+    "rule_name_en": "Urban Rail Transit Brake Systems: Brake Control Units (BCU)",
     "category_code": "51",
     "category_zh": "51城市轨道交通机车辆产品",
     "category_en": "Urban Rail Transit Rolling Stock Products",
@@ -3015,7 +3015,7 @@
   },
   {
     "rule_name_zh": "城轨绝缘轨距塑料件",
-    "rule_name_en": "Urban Rail Insulating Gauge Plastic Components",
+    "rule_name_en": "Urban Rail Plastic Insulating Gauge Components",
     "category_code": "53",
     "category_zh": "53城轨工务产品",
     "category_en": "Urban Rail Track Works Products",

@@ -313,12 +313,13 @@ def main() -> int:
         named_certs = sum(1 for c in certs if c["rule_name_zh"])
         max_model_len = max(len(c["models_summary"]) for c in certs)
 
-        rule_set = {r["rule_name_zh"] for r in rules}
+        rule_map = {r["rule_name_zh"]: r for r in rules}
         cat_set = {r["category_zh"] for r in cats}
         std_set = {r["standard_code"] for r in stds}
         mfg_set = {r["company_name_zh"] for r in mfgs}
 
         rel_errs = 0
+        trunc_errs = 0
         if cat_sum != len(certs) or mfg_sum != len(certs) or rule_sum != named_certs:
             rel_errs += 1
         if max_model_len > 500:
@@ -326,24 +327,31 @@ def main() -> int:
         for c in certs:
             if c["category_zh"] not in cat_set:
                 rel_errs += 1
-            if c["rule_name_zh"] and c["rule_name_zh"] not in rule_set:
-                rel_errs += 1
+            if c["rule_name_zh"]:
+                if c["rule_name_zh"] not in rule_map:
+                    rel_errs += 1
+                elif c["rule_name_en"] != rule_map[c["rule_name_zh"]]["rule_name_en"]:
+                    rel_errs += 1
             if c["company_name_zh"] not in mfg_set:
                 rel_errs += 1
             if c["standards_referenced"]:
                 for sc in c["standards_referenced"].split("; "):
                     if sc not in std_set:
                         rel_errs += 1
+            ms = c["models_summary"]
+            if "see CRCC certificate annex" in ms:
+                if not re.search(r"; \.\.\. \((?:\+\d+ more items|additional items omitted); see CRCC certificate annex\)$", ms):
+                    trunc_errs += 1
         for m in mfgs:
             if int(m["category_count"]) != len(m["categories_en"].split("; ")):
                 rel_errs += 1
 
         print(
-            f"[{'PASS' if rel_errs == 0 else 'FAIL'}] cross-table integrity: "
+            f"[{'PASS' if (rel_errs == 0 and trunc_errs == 0) else 'FAIL'}] cross-table integrity: "
             f"cat_sum={cat_sum}, mfg_sum={mfg_sum}, rule_sum={rule_sum}/{named_certs}, "
-            f"max_models_len={max_model_len}, rel_errs={rel_errs}"
+            f"max_models_len={max_model_len}, rel_errs={rel_errs}, trunc_errs={trunc_errs}"
         )
-        if rel_errs:
+        if rel_errs or trunc_errs:
             errors += 1
 
     # 3. PII & secret hygiene across ALL repository files
@@ -402,6 +410,18 @@ def main() -> int:
     missing_tokens = [t for t in required_readme_tokens if t not in readme_txt]
     print(f"[{'PASS' if not missing_tokens else 'FAIL'}] README number & link parity: missing={missing_tokens}")
     if missing_tokens:
+        errors += 1
+
+    # 5. Mirror script schema parity (Hugging Face & Kaggle)
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import sync_mirrors as sm
+
+        sm.validate_hf_dry_run()
+        sm.validate_kaggle_dry_run()
+        print("[PASS] mirror metadata parity: HF YAML + Kaggle schema/resources 1:1 verified")
+    except Exception as exc:
+        print(f"[FAIL] mirror metadata parity: {exc}")
         errors += 1
 
     return 1 if errors else 0

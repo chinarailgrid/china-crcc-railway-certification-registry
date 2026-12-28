@@ -28,7 +28,7 @@ All five tables are published in both UTF-8 RFC-4180 CSV (`\n` line endings) and
 | `rule_name_zh` | string | Yes | Official Chinese CRCC implementation rule name (`2` notice-only records are empty) |
 | `rule_name_en` | string | Yes | Verified English railway-engineering translation (`100%` coverage of all `288` named rules) |
 | `standards_referenced` | string | Yes | Semicolon-delimited (`"; "`) ASCII-normalized technical standard codes cited on the certificate (`3,832` populated; `1,358` empty upstream) |
-| `company_name_zh` | string | No | Legal Chinese corporate name of the CRCC certificate holder (applicant /委托人) |
+| `company_name_zh` | string | No | Legal Chinese corporate name of the CRCC certificate holder (applicant / 委托人) |
 | `company_name_en` | string | No | Verified English corporate name of the certificate holder (pure ASCII, 1:1 bijective with `company_name_zh`) |
 | `manufacturer_zh` | string | Yes | Official Chinese name of the listed manufacturer (生产者) when published separately (`144` rows differ from `company_name_zh`) |
 | `factory_zh` | string | Yes | Official Chinese name of the listed production plant (生产企业) when published separately (`229` rows differ from `company_name_zh`) |
@@ -106,5 +106,5 @@ Raw CRCC registry `standard` fields mix full-width semicolons (`；`), Chinese e
 
 ## 4. Model-Summary Policy & Canonical URL Policy
 
-- **Model schedules (`models_summary`)**: Approximately `96%` (`4,983` of `5,190`) of active certificates fit intact within `500` characters. For the `207` certificates carrying extensive turnout, frog, bearing, or bogie schedules (`501` to `3,588` characters), entries are truncated cleanly at a semicolon item boundary under `500` characters and annotated with `; ... (+N more items; see CRCC certificate annex)` to keep tabular files lightweight and prevent multi-KB CSV cell bloat.
+- **Model schedules (`models_summary`)**: Approximately `96%` (`4,983` of `5,190`) of active certificates fit intact within `500` characters. For the `207` certificates carrying extensive turnout, frog, bearing, or bogie schedules (`501` to `3,588` characters), entries are truncated cleanly at complete item boundaries under `500` characters (never mid-word or mid-parenthesis) and annotated with `; ... (+N more items; see CRCC certificate annex)` (or `; ... (additional items omitted; see CRCC certificate annex)` for schedules containing internal semicolons or enumeration-comma delimiters) to keep tabular files lightweight and prevent multi-KB CSV cell bloat.
 - **Canonical URLs**: Every `chinarailgrid_supplier_url` is emitted ONLY when the joined supplier record is publicly published (`status = 'published'`). Every `chinarailgrid_verify_url` uses the clean canonical portal URL `https://www.chinarailgrid.com/crcc-verify` with zero query parameters, respecting `robots.txt` rules.
